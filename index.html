@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SmartTap - حلول QR وNFC الذكية لربط أعمالك بالعالم الرقمي">
+<title>SmartTap | Tap. Scan. Connect.</title>
+<style>
+:root{--bg:#050914;--panel:#0b1427;--panel2:#101d35;--blue:#087cff;--cyan:#13d9ff;--text:#f4f8ff;--muted:#aab8d1;--line:#173e70}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 82% 2%,#123e78 0,transparent 34%),radial-gradient(ellipse at 5% 42%,#071d3c 0,transparent 30%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1140px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#050914eF;border-bottom:1px solid #12345c;backdrop-filter:blur(14px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.logo{font-size:28px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--cyan)}.navlinks{display:flex;gap:22px;color:#d9e8ff;font-size:14px}.navright{display:flex;gap:9px;align-items:center}.lang,.menu{background:#0d1b32;border:1px solid #20518a;color:white;border-radius:22px;padding:8px 13px}.menu{display:none}
+.hero{padding:78px 0 55px;display:grid;grid-template-columns:1.02fr .98fr;gap:38px;align-items:center}.eyebrow{color:var(--cyan);font-weight:bold}.hero h1{font-size:clamp(36px,5vw,62px);line-height:1.15;margin:10px 0}.hero h1 span{color:var(--cyan)}.hero p{color:var(--muted);font-size:18px;max-width:580px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:30px;padding:12px 23px;font-weight:bold;background:linear-gradient(100deg,#087cff,#12cfff);color:white;box-shadow:0 0 25px #087cff55}.btn.alt{background:#10203b;border:1px solid #24609c;box-shadow:none}.heroimg{position:relative}.heroimg img{width:100%;height:410px;object-fit:cover;border-radius:30px;border:1px solid #168fe8;box-shadow:0 15px 60px #087cff35}.pill{position:absolute;bottom:18px;right:18px;background:#061329eF;border:1px solid #168bd8;padding:10px 16px;border-radius:15px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:15px auto 55px}.feature,.card,.step,.paybox{background:linear-gradient(145deg,#102542dd,#081121);border:1px solid #1a4d7d;border-radius:22px;padding:22px;box-shadow:0 12px 32px #0005;transition:transform .2s,border-color .2s}.feature:hover,.card:hover,.step:hover{transform:translateY(-5px);border-color:var(--cyan)}.feature{text-align:center;color:#d9eaff}.feature b{display:block;color:var(--cyan);font-size:22px}
+section{padding:30px 0 55px}.sectionhead{text-align:center;margin-bottom:25px}.sectionhead h2{font-size:34px;margin:0}.sectionhead h2:after{content:'';display:block;width:66px;height:3px;border-radius:9px;background:linear-gradient(90deg,var(--blue),var(--cyan));margin:9px auto 0}.sectionhead p{color:var(--muted);margin:5px}
+.products{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.card{padding:0;overflow:hidden}.card img{width:100%;height:245px;object-fit:cover;display:block;filter:saturate(1.12)}.cardbody{padding:20px}.price{font-size:30px;font-weight:900;color:var(--cyan);margin:10px 0;text-shadow:0 0 18px #13d9ff44}.small{color:var(--muted);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{text-align:center}.step .num{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;margin:0 auto 10px;background:#087cff;color:white;font-weight:bold;font-size:20px}
+.paygrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}.paybox h3{margin-top:0}.wallet{font-size:26px;font-weight:bold;color:var(--cyan);direction:ltr;text-align:right;letter-spacing:1px}.copyrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.copybtn{background:#152a49;color:#fff;border:1px solid #2d6baa;border-radius:12px;padding:10px 16px}.notice{font-size:13px;color:#b7c7df;margin-top:12px}
+.contact{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.contact a{background:#10213c;border:1px solid #1d4d80;border-radius:14px;padding:12px 18px}
+footer{border-top:1px solid #173e70;padding:25px 0;color:var(--muted);text-align:center}
+@media(max-width:800px){.navlinks{display:none}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:38px}.heroimg img{height:270px}.features{grid-template-columns:repeat(2,1fr)}.products,.paygrid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.nav{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#">Smart<span>Tap</span></a>
+<nav class="navlinks"><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#products" data-ar="المنتجات" data-en="Products">المنتجات</a><a href="#benefits" data-ar="المميزات" data-en="Benefits">المميزات</a><a href="#how" data-ar="طريقة الاستخدام" data-en="How it works">طريقة الاستخدام</a><a href="#payment" data-ar="الدفع" data-en="Payment">الدفع</a><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></nav>
+<div class="navright"><button class="lang" id="langBtn" type="button">English 🌐</button><a class="btn" href="#products" data-ar="اطلب الآن" data-en="Order now">اطلب الآن</a></div>
+</div></header>
+<main>
+<div class="wrap">
+<section class="hero" id="home">
+<div><div class="eyebrow" data-ar="Tap. Scan. Connect." data-en="Tap. Scan. Connect.">Tap. Scan. Connect.</div>
+<h1><span>SmartTap</span><br><span data-ar="حلول ذكية لربط أعمالك بالعالم الرقمي" data-en="Smart ways to connect your business to the digital world">حلول ذكية لربط أعمالك بالعالم الرقمي</span></h1>
+<p data-ar="شريحة واحدة تجمع QR وNFC لتسهيل وصول عملائك إلى بياناتك وخدماتك وموقعك الإلكتروني." data-en="One smart tag combining QR and NFC, helping customers reach your details, services and website instantly.">شريحة واحدة تجمع QR وNFC لتسهيل وصول عملائك إلى بياناتك وخدماتك وموقعك الإلكتروني.</p>
+<div class="actions"><a class="btn" href="#products" data-ar="اكتشف المنتجات ←" data-en="Explore products →">اكتشف المنتجات ←</a><a class="btn alt" href="#how" data-ar="كيف تعمل؟" data-en="How does it work?">كيف تعمل؟</a></div></div>
+<div class="heroimg"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85" alt="تقنيات وأجهزة رقمية"><div class="pill" data-ar="QR + NFC في تجربة واحدة" data-en="QR + NFC in one experience">QR + NFC في تجربة واحدة</div></div>
+</section>
+<div class="features">
+<div class="feature"><b>01</b><span data-ar="سهل الاستخدام" data-en="Easy to use">سهل الاستخدام</span></div>
+<div class="feature"><b>02</b><span data-ar="وصول سريع" data-en="Instant access">وصول سريع</span></div>
+<div class="feature"><b>03</b><span data-ar="تصميم مخصص" data-en="Custom design">تصميم مخصص</span></div>
+<div class="feature"><b>04</b><span data-ar="متوافق مع الهواتف" data-en="Phone friendly">متوافق مع الهواتف</span></div>
+</div>
+<section id="products"><div class="sectionhead"><h2 data-ar="منتجاتنا" data-en="Our products">منتجاتنا</h2><p data-ar="اختار الحل المناسب لعملك" data-en="Choose the solution that fits your business">اختار الحل المناسب لعملك</p></div>
+<div class="products">
+<article class="card"><img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=1000&q=85" alt="هاتف ذكي وتقنية رقمية"><div class="cardbody"><h3 data-ar="شريحة SmartTap — QR + NFC" data-en="SmartTap tag — QR + NFC">شريحة SmartTap — QR + NFC</h3><p class="small" data-ar="شريحة بتصميم مخصص تساعد عملاءك على الوصول إلى صفحتك أو بياناتك بمجرد المسح أو التقريب." data-en="A custom-designed tag that takes customers to your page or details with a scan or tap.">شريحة بتصميم مخصص تساعد عملاءك على الوصول إلى صفحتك أو بياناتك بمجرد المسح أو التقريب.</p><div class="price" data-ar="450 جنيه" data-en="EGP 450">450 جنيه</div><a class="btn" href="#payment" data-ar="اطلب الشريحة" data-en="Order tag">اطلب الشريحة</a></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85" alt="موقع إلكتروني على شاشة"><div class="cardbody"><h3 data-ar="موقع تفاعلي خاص بعملك" data-en="Interactive website for your business">موقع تفاعلي خاص بعملك</h3><p class="small" data-ar="صفحة إلكترونية تعرض خدماتك وبياناتك وروابط التواصل بصورة منظمة ومتوافقة مع الموبايل." data-en="A mobile-friendly page showcasing your services, business details and contact links.">صفحة إلكترونية تعرض خدماتك وبياناتك وروابط التواصل بصورة منظمة ومتوافقة مع الموبايل.</p><div class="price" data-ar="300 جنيه" data-en="EGP 300">300 جنيه</div><a class="btn" href="#payment" data-ar="اطلب الموقع" data-en="Order website">اطلب الموقع</a></div></article>
+</div></section>
+
+<section id="benefits"><div class="sectionhead"><h2 data-ar="ليه تختار SmartTap؟" data-en="Why choose SmartTap?">ليه تختار SmartTap؟</h2><p data-ar="حوّل طريقة تعريف الناس بنشاطك إلى تجربة أسرع وأسهل وأكثر احترافية" data-en="Make the way people discover your business faster, easier and more professional">حوّل طريقة تعريف الناس بنشاطك إلى تجربة أسرع وأسهل وأكثر احترافية</p></div>
+<div class="products">
+<div class="feature"><b>⚡ وصول أسرع</b><h3 data-ar="بدون كتابة روابط طويلة" data-en="No long links to type">بدون كتابة روابط طويلة</h3><span class="small" data-ar="العميل يمسح QR أو يقرّب هاتفه من NFC ليفتح الصفحة أو بيانات التواصل مباشرة." data-en="Customers scan the QR or tap their phone on NFC to open your page or contact details instantly.">العميل يمسح QR أو يقرّب هاتفه من NFC ليفتح الصفحة أو بيانات التواصل مباشرة.</span></div>
+<div class="feature"><b>💼 صورة أكثر احترافية</b><h3 data-ar="سيب انطباع مميز" data-en="Make a stronger impression">سيب انطباع مميز</h3><span class="small" data-ar="قدّم بيانات نشاطك في شريحة أنيقة وصفحة منظمة بدل الكروت الورقية التقليدية." data-en="Present your business through a stylish tag and organized page instead of traditional paper cards.">قدّم بيانات نشاطك في شريحة أنيقة وصفحة منظمة بدل الكروت الورقية التقليدية.</span></div>
+<div class="feature"><b>🔗 كل روابطك في مكان واحد</b><h3 data-ar="سهّل التواصل معاك" data-en="Keep your links together">سهّل التواصل معاك</h3><span class="small" data-ar="اجمع واتساب، الهاتف، الموقع، صفحات التواصل والخدمات في صفحة واحدة." data-en="Bring WhatsApp, phone, website, social profiles and services together on one page.">اجمع واتساب، الهاتف، الموقع، صفحات التواصل والخدمات في صفحة واحدة.</span></div>
+<div class="feature"><b>📱 مناسب لعملائك</b><h3 data-ar="تجربة سهلة بالموبايل" data-en="A mobile-friendly experience">تجربة سهلة بالموبايل</h3><span class="small" data-ar="الصفحة مصممة لتظهر بشكل واضح على الهواتف والكمبيوتر، وQR متاح حتى للأجهزة التي لا تدعم NFC." data-en="The page works on phones and computers, and QR is available even on devices without NFC.">الصفحة مصممة لتظهر بشكل واضح على الهواتف والكمبيوتر، وQR متاح حتى للأجهزة التي لا تدعم NFC.</span></div>
+</div></section>
+
+<section id="how"><div class="sectionhead"><h2 data-ar="كيف يعمل SmartTap؟" data-en="How does SmartTap work?">كيف يعمل SmartTap؟</h2><p data-ar="ثلاث خطوات بسيطة" data-en="Three simple steps">ثلاث خطوات بسيطة</p></div><div class="steps">
+<div class="step"><div class="num">1</div><h3 data-ar="امسح أو قرّب هاتفك" data-en="Scan or tap your phone">امسح أو قرّب هاتفك</h3><p class="small" data-ar="استخدم كاميرا الهاتف أو خاصية NFC." data-en="Use your phone camera or NFC.">استخدم كاميرا الهاتف أو خاصية NFC.</p></div>
+<div class="step"><div class="num">2</div><h3 data-ar="افتح الصفحة" data-en="Open the page">افتح الصفحة</h3><p class="small" data-ar="تظهر بياناتك وروابطك في لحظات." data-en="Your details and links appear instantly.">تظهر بياناتك وروابطك في لحظات.</p></div>
+<div class="step"><div class="num">3</div><h3 data-ar="اتصل وتفاعل" data-en="Connect and interact">اتصل وتفاعل</h3><p class="small" data-ar="خلّي الوصول إلى نشاطك أسهل لعملائك." data-en="Make it easier for customers to reach your business.">خلّي الوصول إلى نشاطك أسهل لعملائك.</p></div>
+</div></section>
+<section id="payment"><div class="sectionhead"><h2 data-ar="الدفع وطلب المنتجات" data-en="Payment & ordering">الدفع وطلب المنتجات</h2><p data-ar="بيانات محفظة WE Pay" data-en="WE Pay wallet details">بيانات محفظة WE Pay</p></div>
+<div class="paygrid"><div class="paybox"><h3 data-ar="رقم الكاش — WE Pay" data-en="Cash number — WE Pay">رقم الكاش — WE Pay</h3><div class="wallet" id="walletNum">01505667671</div><div class="copyrow"><button class="copybtn" id="copyBtn" data-ar="انسخ الرقم" data-en="Copy number">انسخ الرقم</button><a class="btn" href="https://wa.me/201505667671?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20SmartTap" target="_blank" rel="noopener" data-ar="أرسل طلبك واتساب" data-en="Send order on WhatsApp">أرسل طلبك واتساب</a></div><p class="notice" data-ar="حوّل المبلغ إلى رقم WE Pay، ثم تواصل معنا لتأكيد الطلب. لا تشارك رمز التحقق أو الرقم السري للمحفظة مع أي شخص." data-en="Transfer to the WE Pay number, then contact us to confirm your order. Never share your wallet PIN or verification code.">حوّل المبلغ إلى رقم WE Pay، ثم تواصل معنا لتأكيد الطلب. لا تشارك رمز التحقق أو الرقم السري للمحفظة مع أي شخص.</p></div>
+<div class="paybox"><h3 data-ar="تأكيد الطلب" data-en="Confirm your order">تأكيد الطلب</h3><p class="small" data-ar="بعد التحويل، ابعتلنا رسالة فيها اسم المنتج واسم صاحب التحويل، وسنراجع الدفع ونأكد طلبك." data-en="After transferring, message us with the product name and sender name. We will review the payment and confirm your order.">بعد التحويل، ابعتلنا رسالة فيها اسم المنتج واسم صاحب التحويل، وسنراجع الدفع ونأكد طلبك.</p><a class="btn" href="https://wa.me/201505667671?text=%D8%AA%D9%85%20%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D8%8C%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%D9%8A" target="_blank" rel="noopener" data-ar="تأكيد الطلب عبر واتساب" data-en="Confirm via WhatsApp">تأكيد الطلب عبر واتساب</a></div></div>
+</section>
+<section id="contact"><div class="sectionhead"><h2 data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</h2><p data-ar="جاهزين نساعدك تختار الحل المناسب" data-en="We’re ready to help you choose">جاهزين نساعدك تختار الحل المناسب</p></div><div class="contact"><a href="https://wa.me/201505667671" target="_blank" rel="noopener">WhatsApp</a><a href="tel:01505667671" data-ar="اتصال: 01505667671" data-en="Call: 01505667671">اتصال: 01505667671</a></div></section>
+</div></main>
+<footer><div class="wrap">© 2026 SmartTap — Tap. Scan. Connect.</div></footer>
+<script>
+let lang='ar';
+const btn=document.getElementById('langBtn');
+btn.addEventListener('click',()=>{
+ lang=lang==='ar'?'en':'ar';
+ document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-ar]').forEach(el=>{el.textContent=el.dataset[lang]});
+ btn.textContent=lang==='ar'?'English 🌐':'العربية 🌐';
+});
+document.getElementById('copyBtn').addEventListener('click',async()=>{
+ const number=document.getElementById('walletNum').textContent;
+ try{await navigator.clipboard.writeText(number);alert(lang==='ar'?'تم نسخ رقم WE Pay':'WE Pay number copied');}
+ catch(e){alert(lang==='ar'?'رقم الكاش: '+number:'Cash number: '+number);}
+});
+</script>
+</body></html>
